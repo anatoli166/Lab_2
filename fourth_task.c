@@ -4,8 +4,12 @@
 int main()
 {
     // declare  variable, set its value to 1
-
+    int x = 1;
     // create a while loop that runs while the variable is less than or equal to 20
+    while ( x < 21 ){
+        printf("%d \n", x);
+        x = x+1;
+    }
     {
 
         // increment the variable by 1
